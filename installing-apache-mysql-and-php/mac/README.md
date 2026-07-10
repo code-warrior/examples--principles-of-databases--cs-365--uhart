@@ -111,15 +111,19 @@ Save the file.
 
 ### 3. Enable the `userdir` Shared Object
 
-Uncomment the following line:
+Search for `LoadModule userdir`. This will yield a result that looks like either of the following, each behind a comment:
 
 ```apacheconf
 LoadModule userdir libexec/apache2/mod_userdir.so
 ```
 
-In Sequoia it’s `LoadModule userdir_module libexec/apache2/mod_userdir.so`
+or
 
-Save the file.
+```apacheconf
+LoadModule userdir_module libexec/apache2/mod_userdir.so
+```
+
+Uncomment the line, then save the file.
 
 ### 4. Update `User` and `Group`
 
