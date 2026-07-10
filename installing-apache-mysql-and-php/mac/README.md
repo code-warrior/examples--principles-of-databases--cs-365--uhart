@@ -1,8 +1,8 @@
-# Configure Apache, MySQL, and PHP on macOS Ventura
+# Configure Apache, MySQL, and PHP on macOS Monterey and Ventura
 
-This tutorial will walk you through the installation of a LAMP stack for macOS Ventura (13.7). We’ll configure the pre-installed version of Apache, download and configure MySQL 9.0.1 from Oracle, and then install and configure PHP 8.3 via Homebrew.
+This tutorial will walk you through the installation of a LAMP stack for macOS Monterey (12.7.6) and Ventura (13.7). We’ll configure the *pre-installed* version of Apache, download and configure MySQL 9.0.1 from Oracle, and then install and configure PHP 8.3 via Homebrew.
 
-**Note**: This was also tested in macOS Monterey (12.7.6) running version 8.03 of MySQL.
+**Note**: This was also tested in macOS  running version .
 
 ---
 
