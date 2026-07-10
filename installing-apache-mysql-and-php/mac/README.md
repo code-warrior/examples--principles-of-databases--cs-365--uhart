@@ -136,6 +136,13 @@ Group _www
 
 For `User`, change `_www` to your Mac’s current user short name. (Type `whoami` in The Terminal to get this value.) For `Group`, change `_www` to `staff`.
 
+Mine would look like…
+
+```apacheconf
+User royv
+Group staff
+```
+
 Save the file. This is the last change to `httpd.conf`, so you may now close it.
 
 ### 5. Enable The Sites Folder
