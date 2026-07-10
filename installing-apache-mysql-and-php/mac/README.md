@@ -44,9 +44,10 @@ The Terminal should respond with only a single entry, akin to `/usr/sbin/httpd` 
 
 ### 1. Put `/etc/apache2` under Git control: `sudo git init`
 
-### 2. Open `/etc/apache2/httpd.conf` in an editor
+### 2. Open Then Save `/etc/apache2/httpd.conf` in your editor
 
-Look for the following line:
+This step strips whitespace from the file. It assumes that you have your editor configured to strip unnecessary whitespace from files.
+
 
 ```apacheconf
 #PHP was deprecated in macOS 11 and removed from macOS 12
