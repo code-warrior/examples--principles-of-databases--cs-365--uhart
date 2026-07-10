@@ -163,7 +163,7 @@ the path would be `/Users/royv/Sites`.
 
 ### 7. Add Your User-Specific Config File
 
-Navigate to the `/etc/apache2/users` folder and see if you have a `.conf` file with your computer’s short name in the file name. It’s likely that you don’t. (Type `whoami` in The Terminal to get your short name.) For example, if my short name was `royv`, then a `royv.conf` file should exist under the `users` folder. If it doesn’t exist, create it (you’ll be asked for your current user’s password):
+Navigate to the `/etc/apache2/users` folder and see if you have a `.conf` file with your computer’s short name in the file name. In my case, I’d look for `royv.conf`. (Type `whoami` in The Terminal to get your short name.) If it doesn’t exist, create it (you’ll be asked for your current user’s password):
 
 ```bash
 sudo touch $(whoami).conf
