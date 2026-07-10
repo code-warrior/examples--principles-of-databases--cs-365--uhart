@@ -32,6 +32,16 @@ brew install php
 
 **Note**: You will be asked repeatedly for the password associated with the current user anytime you save `httpd.conf`, starting with step 2 below.
 
+### 0. Ensure Only the Pre-Installed Version is Installed
+
+Before you begin, make sure you only have *one* Apache installation, and that it‘s the default. Run the following command:
+
+```bash
+which httpd
+```
+
+The Terminal should respond with only a single entry, akin to `/usr/sbin/httpd` or `/usr/sbin/apachectl`. If you have more than one entry, then you have more than a copy of Apache in addition to the pre-installed version. Ensure only the version in the `sbin` directory, the pre-installed version, is the one you’re using.
+
 ### 1. Put `/etc/apache2` under Git control: `sudo git init`
 
 ### 2. Open `/etc/apache2/httpd.conf` in an editor
