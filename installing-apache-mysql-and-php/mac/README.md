@@ -189,7 +189,7 @@ sudo apachectl graceful
 
 ### 9. Visit `localhost`
 
-1. Open a browser and point it at `localhost`, making sure the address bar uses `http` and not `https`. It should say, “It Works!”
+1. Open a browser and point it at `localhost`, making sure the address bar uses `http` and not `https`. It should say, “It Works!”, which is sourced from `index.html` found at `/Library/WebServer/Documents`. (**Note**: `localhost:8080` is sourced from `/usr/local/var/www`.)
 2. Repoint your browser to `localhost/~YOUR_USERNAME`, where `YOUR_USERNAME` is your Mac’s short name. It should say “Index of /”
 
 ---
