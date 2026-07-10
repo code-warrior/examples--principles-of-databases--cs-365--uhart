@@ -48,6 +48,9 @@ The Terminal should respond with only a single entry, akin to `/usr/sbin/httpd` 
 
 This step strips whitespace from the file. It assumes that you have your editor configured to strip unnecessary whitespace from files.
 
+### 3. Load the PHP Module in `httpd.conf`
+
+Look for the following line
 
 ```apacheconf
 #PHP was deprecated in macOS 11 and removed from macOS 12
