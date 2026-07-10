@@ -8,7 +8,7 @@ This tutorial will walk you through the installation of a LAMP stack for macOS M
 
 ## Install MySQL
 
-Download the Community Server version of MySQL (version 9.1 as of this writing) from [MySQL Community Downloads](https://dev.mysql.com/downloads/mysql/). Choose the **DMG Archive** version of the installer for the chip on your machine: **x86, 64-bit** for Intel chips; **ARM, 64-bit** for the Apple M1, M2, and M3 chips. Make sure to take all the defaults during the installation process.
+Download the Community Server version of MySQL, [version 9.1 as of this writing for Ventura](https://dev.mysql.com/downloads/mysql/), or [8.034 of MySQL for Monterey](https://downloads.mysql.com/archives/community/?tpl=files&os=33&version=8.0.34&osva=macOS%2013%20(x86%2C%2064-bit)#downloads). Choose the **DMG Archive** version of the installer for the chip on your machine: **x86, 64-bit** for Intel chips; **ARM, 64-bit** for the Apple M1, M2, and M3 chips. Make sure to take all the defaults during the installation process.
 
 You should have access to MySQL from The Terminal. Check before you proceed: Launch The Terminal, then type `which mysql`. Your response should be akin to, `/usr/local/mysql/bin/mysql`. If the response is `not found`, then look at the MySQL entry in `System Settings`. The path to the MySQL binaries appears under the large version number on the right.
 
