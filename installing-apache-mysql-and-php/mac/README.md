@@ -91,7 +91,7 @@ DirectoryIndex index.php index.html
 sudo apachectl graceful
 ```
 
-See the [Apache-Related Commands](some-apache-commands.md) file for more commands.
+See the [Apache-Related Commands](../some-apache-commands.md) file for more commands.
 
 ---
 
