@@ -1,4 +1,4 @@
-/* mysql -u root -p < setup.sql */
+-- mysql -u root -p < setup.sql
 
 DROP DATABASE IF EXISTS music;
 
