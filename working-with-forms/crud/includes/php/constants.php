@@ -1,7 +1,7 @@
 <?php
 
-define("NOTHING_FOUND",  0);
-define("SEARCH",         1);
-define("UPDATE",         2);
-define("INSERT",         3);
-define("DELETE",         4);
+const NOTHING_FOUND = 0;
+const SEARCH = 1;
+const UPDATE = 2;
+const INSERT = 3;
+const DELETE = 4;
