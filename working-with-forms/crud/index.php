@@ -40,8 +40,12 @@ if ($option != null) {
                 echo '<div id="error">One or both fields were empty, ' .
                     'but both must be filled out. Please try again.</div>' . "\n";
             } else {
-                update($_POST['current-attribute'], $_POST['new-attribute'],
-                    $_POST['query-attribute'], $_POST['pattern']);
+                update(
+                    $_POST['current-attribute'],
+                    $_POST['new-attribute'],
+                    $_POST['query-attribute'],
+                    $_POST['pattern']
+                );
             }
 
             break;
@@ -51,21 +55,20 @@ if ($option != null) {
                 echo '<div id="error">At least one field in your insert request ' .
                      'is empty. Please try again.</div>' . "\n";
             } else {
-                insert($_POST['artist-id'],$_POST['artist-name']);
+                insert($_POST['artist-id'], $_POST['artist-name']);
             }
 
             break;
 
         case DELETE:
             if (("" == $_POST['current-attribute']) || ("" == $_POST['pattern'])) {
-            echo '<div id="error">At least one field in your delete procedure ' .
+                echo '<div id="error">At least one field in your delete procedure ' .
                  'is empty. Please try again.</div>' . "\n";
-        } else {
-            delete($_POST['current-attribute'], $_POST['pattern']);
-        }
+            } else {
+                delete($_POST['current-attribute'], $_POST['pattern']);
+            }
 
-        break;
-
+            break;
     }
 }
 
