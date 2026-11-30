@@ -1,6 +1,6 @@
 <?php
 
-function search($search) {
+function search($search): void {
     try {
         $db = new PDO(
             "mysql:host=" . DBHOST . "; dbname=" . DBNAME . ";charset=utf8",
@@ -43,9 +43,11 @@ function search($search) {
 
         exit;
     }
+
+    return;
 }
 
-function update($current_attribute, $new_attribute, $query_attribute, $pattern) {
+function update($current_attribute, $new_attribute, $query_attribute, $pattern): void {
     try {
         $db = new PDO(
             "mysql:host=" . DBHOST . "; dbname=" . DBNAME . ";charset=utf8",
@@ -60,9 +62,11 @@ function update($current_attribute, $new_attribute, $query_attribute, $pattern) 
 
         exit;
     }
+
+    return;
 }
 
-function insert($artist_id, $artist_name) {
+function insert($artist_id, $artist_name): void {
     try {
         $db = new PDO(
             "mysql:host=" . DBHOST . "; dbname=" . DBNAME . ";charset=utf8",
@@ -83,9 +87,11 @@ function insert($artist_id, $artist_name) {
 
         exit;
     }
+
+    return;
 }
 
-function delete($current_attribute, $pattern) {
+function delete($current_attribute, $pattern): void {
     try {
         $db = new PDO(
             "mysql:host=" . DBHOST . "; dbname=" . DBNAME . ";charset=utf8",
@@ -100,4 +106,6 @@ function delete($current_attribute, $pattern) {
 
         exit;
     }
+
+    return;
 }
