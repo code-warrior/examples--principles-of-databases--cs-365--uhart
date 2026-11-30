@@ -13,7 +13,7 @@ function search($search) {
         $statement -> execute();
 
         if (count($statement -> fetchAll()) == 0) {
-            return 0;
+            echo '<div id="error">Nothing found.</div' . "\n";
         } else {
             echo "      <table>\n";
             echo "        <thead>\n";
